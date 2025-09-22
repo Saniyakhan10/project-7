@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Today's task</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(to right, #f6fba2, #20ded3);
+        }
+        
+        #div_1 {
+            background-color: white;
+            height: 130px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            /* padding-top: 25px; */
+            align-items: center;
+            flex-direction: column;
+        }
+        
+        #div_1 h1:hover {
+            color: brown;
+        }
+        
+        #div_2 {
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            padding-top: 15px;
+        }
+        
+        #div_2 a {
+            text-decoration: none;
+            padding: 10px;
+            color: black;
+            font-weight: bold;
+        }
+        
+        #div_2 a:hover {
+            color: red;
+        }
+        
+        #div_2 a:active {
+            color: blue;
+        }
+        
+        .heading {
+            margin: 30px;
+            padding: 20px;
+            margin-bottom: 5px;
+        }
+        
+        ul {
+            list-style-type: square;
+            padding-left: 60px;
+            font-size: 20px;
+        }
+        
+        .img1 {
+            height: 250px;
+            padding-left: 40px;
+            margin: 15px;
+            margin-bottom: 5px;
+        }
+        
+        .table {
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        table {
+            width: 60%;
+            margin: 20px auto;
+        }
+        
+        th,
+        td {
+            border: 0px solid #333;
+            padding: 10px;
+            text-align: center;
+            background-color: #fff;
+            border: none;
+        }
+        
+        th,
+        td:hover {
+            background-color: grey;
+        }
+        
+        th {
+            background-color: #443a3a;
+            color: white;
+        }
+        
+        th:hover {
+            background-color: rgb(12, 29, 39);
+        }
+        
+        footer {
+            background-color: hsl(203, 52%, 10%);
+            height: 100px;
+            text-align: center;
+            padding: 35px;
+            margin-top: 40px;
+            margin-bottom: 30px;
+            color: white;
+            font-size: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+
+        <div id="div_1">
+            <h1><i class="fa-solid fa-star" style="color: #FFD43B;"></i> CSS Beautiful Design Demo</h1>
+            <div id="div_2">
+                <a href="#">Home </a>
+                <a href="#">About </a>
+                <a href="#">Sections </a>
+                <a href="#">Contact </a>
+            </div>
+
+        </div>
+
+    </header>
+
+    <section>
+        <h2 class="heading">Normal CSS List</h2>
+        <ul>
+            <li>Html</li>
+            <li>CSS Styling</li>
+            <li>JavaScript Functions</li>
+        </ul>
+
+        <h2 class="heading">List with Image Marker</h2>
+        <img src="https://cdn.pixabay.com/photo/2016/09/14/08/26/web-1668927_640.jpg" alt="Beautiful Design" class="img1">
+        <img src=" https://www.skillshare.com/blog/wp-content/uploads/2024/04/skillshare-responsive-web-design-101.jpg" alt="Responsive layout" class="img1">
+        <img src="https://s3.amazonaws.com/creativetim_bucket/products/414/original/opt_sds_thumbnail.png?1612539858" alt="Creative UI" class="img1">
+
+        <h2 class="heading">Styled CSS Table</h2>
+
+
+
+        <table>
+            <tr>
+                <th>Course</th>
+                <th>Duration</th>
+            </tr>
+            <tr>
+                <td>HTML & CSS</td>
+                <td>1 Month</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>1.5 Months</td>
+            </tr>
+            <tr>
+                <td>ReactJS</td>
+                <td>2 months</td>
+            </tr>
+        </table>
+
+
+        <footer>
+            <p>✨Designed with Love using CSS✨</p>
+        </footer>
+    </section>
+
+</body>
+
+</html>
